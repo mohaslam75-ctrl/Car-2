@@ -1,0 +1,24 @@
+Implemented in starter:
+- Android native Java app, minSdk 26
+- Landscape 1024x600 dashboard layout
+- Digital GPS speed
+- GPS trip distance accumulation
+- Fuel estimate from manually configured km/L
+- Fuel capacity, fuel amount and petrol price inputs
+- PKR amount to litres calculation; litres to price can be calculated as litres x rate (UI enhancement pending)
+- 20 theme labels and accent palettes
+- Local music library picker delegates playback to installed player
+- Navigation intent, YouTube shortcut, Android settings shortcuts
+- SharedPreferences persistence
+
+Not implemented / requires next development phase:
+- Custom embedded audio/video playback and codec validation
+- 10-band EQ, bass/treble processing, limiter and DSP routing
+- GPS-linked volume automation (system volume permissions / head-unit-specific integration)
+- FM radio hardware integration; online radio streaming
+- Trip/tour route database, destination history and export
+- Fuel sender hardware integration and calibration
+- Touch-drag fuel needle
+- Video double tap, swipe brightness/volume, speed 2x-10x
+- Automatic Android home launcher role / boot start
+- Extensive device-specific testing on the actual head unit
